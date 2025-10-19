@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* ---- Yıldız dokuları & animasyonlar ---- */
+@layer utilities {
+  /* küçük ve sık yıldızlar */
+  .bg-stars-xs {
+    background-image: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'>\
+<g fill='white'>\
+<circle cx='10' cy='20' r='0.8'/>\
+<circle cx='60' cy='18' r='0.7'/>\
+<circle cx='120' cy='25' r='0.9'/>\
+<circle cx='180' cy='30' r='0.6'/>\
+<circle cx='30' cy='70' r='0.8'/>\
+<circle cx='90' cy='65' r='0.6'/>\
+<circle cx='150' cy='80' r='0.8'/>\
+<circle cx='15' cy='120' r='0.9'/>\
+<circle cx='75' cy='110' r='0.7'/>\
+<circle cx='135' cy='125' r='0.8'/>\
+<circle cx='195' cy='115' r='0.7'/>\
+<circle cx='45' cy='165' r='0.8'/>\
+<circle cx='105' cy='175' r='0.6'/>\
+<circle cx='165' cy='160' r='0.8'/>\
+</g></svg>");
+    background-repeat: repeat;
+    background-size: 200px 200px;
+  }
+
+  /* daha büyük ve seyrek yıldızlar */
+  .bg-stars-md {
+    background-image: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'>\
+<g fill='white' opacity='0.9'>\
+<circle cx='40' cy='40' r='1.2'/>\
+<circle cx='140' cy='60' r='1'/>\
+<circle cx='260' cy='50' r='1.1'/>\
+<circle cx='90' cy='140' r='1.2'/>\
+<circle cx='220' cy='160' r='1.1'/>\
+<circle cx='40' cy='240' r='1.2'/>\
+<circle cx='180' cy='260' r='1.1'/>\
+</g></svg>");
+    background-repeat: repeat;
+    background-size: 300px 300px;
+  }
+
+  /* animasyonlar */
+  @keyframes drift-slow {
+    from {
+      background-position: 0 0;
+    }
+    to {
+      background-position: 1000px 600px;
+    }
+  }
+  @keyframes drift-slower {
+    from {
+      background-position: 0 0;
+    }
+    to {
+      background-position: -800px 400px;
+    }
+  }
+  @keyframes twinkle {
+    0%,
+    100% {
+      opacity: 0.9;
+    }
+    50% {
+      opacity: 0.6;
+    }
+  }
+
+  .animate-drift-slow {
+    animation: drift-slow 120s linear infinite;
+  }
+  .animate-drift-slower {
+    animation: drift-slower 200s linear infinite;
+  }
+  .animate-twinkle {
+    animation: twinkle 2.4s ease-in-out infinite;
+  }
+}
