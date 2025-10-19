@@ -14,7 +14,7 @@ const Layout = () => {
 
             <main className="relative z-10 flex min-h-screen items-center justify-center w-screen md:p-8">
                 <div className="backdrop-blur-x items-center justify-center flex flex-col gap-4 bg-white/10 border border-white/20 rounded-2xl shadow-2xl p-4 md:p-8 max-w-7xl text-center">
-                    <img className='w-46 h-46 rounded-full' src="/src/assets/logo.jpeg" alt="Logo" />
+                    <img className='w-46 h-46 rounded-full' src="/logo.jpeg" alt="Logo" />
                     <Outlet />
                 </div>
             </main>
